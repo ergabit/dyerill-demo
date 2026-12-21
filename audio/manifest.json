@@ -1,0 +1,28 @@
+{
+ "sfx": [
+  "dye1",
+  "dye2",
+  "dye3",
+  "dye4",
+  "back1",
+  "press1",
+  "press2",
+  "join1",
+  "join2",
+  "cut1",
+  "cut2",
+  "bad1",
+  "bad2",
+  "undo1",
+  "undo2",
+  "hint",
+  "flood",
+  "win",
+  "star",
+  "tap1",
+  "tap2",
+  "open"
+ ],
+ "music": "music",
+ "music_s": 159.0
+}
